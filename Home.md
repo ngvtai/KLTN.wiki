@@ -12,7 +12,7 @@ thực hiện `title` là giá trị hiển thị ra ngoài .
 * thẻ `stars-rate` chọn điểm đánh giá của người dùng `title` hiển thị loại cho điểm đánh giá, `name` tên lưu giá trị trên database.
 
 ![image](https://user-images.githubusercontent.com/111570888/193386066-f1797f73-5fe8-4cde-a167-e9ac80c5e8c4.png)
-* thẻ `button-send` thực việt gửi thông tin đánh giá .
+* thẻ `button-send` thực việt gửi thông tin đánh giá qua RestApi Post.
 
 ![image](https://user-images.githubusercontent.com/111570888/193386459-091bad1b-c886-42d0-8e03-dd59d85dd07d.png)
 * thẻ `button-tables` mở bản chi tiết đánh giá `title` hiển thị tên nút đánh giá ,`text`chú thích nút đánh giá hoặc tên đánh giá  thẻ `div slot="add-table-view-2"` trong thẻ `button-tables` hiện ra bản đánh giá chi tiết.
@@ -45,6 +45,7 @@ thực hiện `title` là giá trị hiển thị ra ngoài .
 * thẻ  `lable-table` hiển thị tiêu đề ,ghi chú `title` ghi nội dung trên thẻ 
 
 ![image](https://user-images.githubusercontent.com/111570888/193398246-a9ed06fa-45a7-4a13-ae85-26601f9ebd39.png)
+
  4. Input, Text 
 *  thẻ `textarea-table` công cụ người dùng nhập vào từ bàn phím
 
@@ -56,6 +57,9 @@ thực hiện `title` là giá trị hiển thị ra ngoài .
 
 > Rest Api
 Postman + json-server
+
+![image](https://user-images.githubusercontent.com/111570888/193403527-e7cbf5e0-832f-4f3c-a19c-dabe54294e34.png)
+
  
 
 
