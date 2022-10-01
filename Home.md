@@ -58,6 +58,8 @@ thực hiện `title` là giá trị hiển thị ra ngoài .
 ![image](https://user-images.githubusercontent.com/111570888/193398381-201c9e4a-ed52-4c0d-a3ad-a35676897386.png)
 
 > Rest Api
+***
+
 Postman + json-server
 
 ![image](https://user-images.githubusercontent.com/111570888/193403527-e7cbf5e0-832f-4f3c-a19c-dabe54294e34.png)
