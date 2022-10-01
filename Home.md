@@ -1,5 +1,7 @@
 # Báo Cáo 
 > Components
+***
+
 1. Button
 *  thẻ `button-open`button-open có chức năng mở giao diện khảo trên ứng dụng của người dùng 
 thực hiện `title` là giá trị hiển thị ra ngoài .
